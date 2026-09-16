@@ -93,6 +93,8 @@ The canonical repository catalog is `web/catalog.json`, organized into `packs`. 
 
 Jev's `noul`, `choice`, and `score` outputs are typed decisions. A single run is not a validated accuracy, fairness, or consistency benchmark. Puzzle reference notes are teaching aids; subjective judgments have no universal answer key.
 
+**PLC logic example:** import [`examples/plc-conveyor.json`](examples/plc-conveyor.json) to try **Jev as a PLC: conveyor interlock scan**. It tests run/fault latches, Start/Reset edges, stop priority, interlocks, and timer boundaries with a checked A/B answer key. This is a simulation-only portable example, not a built-in catalog entry or a hardware controller. See the [PLC example guide](docs/plc-example.md) for the program, expected results, and offline checks.
+
 ### Conversation lab and question triage
 
 The conversation parser accepts Discord-style messages, labeled turns, or plain text. Inspect parsed speakers, timestamps, and multiline messages before evaluating. Recipient ranking uses only preceding context for each candidate; ties, incomplete runs, and no-reply outcomes remain explicit. Context A/B compares the conversation against the final message alone. No Discord messages are sent.
