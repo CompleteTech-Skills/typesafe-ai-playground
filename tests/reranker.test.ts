@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { setImmediate } from "node:timers/promises";
 import {
   parseCandidates,
   sampleCandidates,
@@ -46,7 +47,7 @@ test("Jev chunks at ten, caps concurrency at three, preserves all supplied candi
         calls++;
         const state = p.state as { candidates: typeof candidates };
         assert.ok(state.candidates.length <= 10);
-        await new Promise((r) => setTimeout(r, 2));
+        await setImmediate();
         active--;
         return {
           answers: Object.fromEntries(
@@ -119,9 +120,12 @@ test("rank metrics use actual shared candidates and detect reversed ordering", (
   const a = vectorRanking(sampleCandidates().slice(0, 20));
   const b = { ...a, candidates: [...a.candidates].reverse() };
   assert.equal(compareRankings(a, a)?.correlation, 1);
-  assert.equal(compareRankings(a, b)?.correlation, -1);
-  assert.equal(compareRankings(a, b)?.overlap, 0);
-  assert.ok(compareRankings(a, b)!.disagreements.length > 0);
+  const reversed = compareRankings(a, b);
+  assert.ok(reversed);
+  assert.equal(reversed.correlation, -1);
+  assert.equal(reversed.overlap, 0);
+  // The four center candidates move fewer than five places.
+  assert.equal(reversed.disagreements.length, 16);
   assert.equal(
     compareRankings(a, { ...b, candidates: b.candidates.slice(1) }),
     null,
