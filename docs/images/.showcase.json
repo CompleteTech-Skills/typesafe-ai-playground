@@ -1,0 +1,122 @@
+{
+ "evidence": {
+  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+  "inputs": {
+   "description": "Community TypeSafe AI playground: 110 use cases, games, dilemmas and model challenges, with editable prompts, A/B comparisons and a mobile-friendly UI.",
+   "icon_sha256": "e4b9190443fc4385befd22cebdd277a01dbcfaae2141cd926095b4143f1f059d",
+   "language": "TypeScript",
+   "license": "MIT",
+   "override_sha256": null,
+   "owner": "CompleteTech-Skills",
+   "repo": "typesafe-ai-playground",
+   "topics": [
+    "evaluation",
+    "llm",
+    "nextjs",
+    "playground",
+    "typesafe",
+    "typescript"
+   ],
+   "type": "fork",
+   "visibility": "public"
+  },
+  "missing": [
+   "file:docs/images/card.svg",
+   "generation:docs/images/banner.png",
+   "record:docs/images/card.svg",
+   "staged:docs/images/banner.png"
+  ],
+  "outputs": {
+   "README.md": {
+    "sha256": "2e51ed652b834bbeda2c3da491e53745fbe155ee81a06daa96558efe978d529c"
+   },
+   "docs/images/banner.png": {
+    "sha256": "f26070c50c1476ab6fb4db8edc433977e3d7f6cbe2155ff0acf5f919efedf9ed"
+   },
+   "public/og.png": {
+    "sha256": "52ea9545b69463e19a42dc6ce3bf38a015cd9b917507deb7073290deab1ccbfa"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 79149,
+   "chips": [
+    {
+     "box": [
+      520,
+      240.1,
+      99.5,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Node.js"
+    },
+    {
+     "box": [
+      631.5,
+      240.1,
+      80.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Tests"
+    },
+    {
+     "box": [
+      723.6,
+      240.1,
+      147.3,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "CI workflows"
+    }
+   ],
+   "fingerprint": "11df5ef0323beb98deeb13aae4a85f98f5828423a5d5e65dd72c7e9a55d4b5cc",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1373595943,
+   "scale": 1,
+   "sha256": "f26070c50c1476ab6fb4db8edc433977e3d7f6cbe2155ff0acf5f919efedf9ed",
+   "staged_description": {
+    "live_description_sha256": "9afad73649c07ac32428424a6b2a97a14ae030316b7f8bc147d070a29f28b224",
+    "sha256": "666013baa1236abfffb70d7609f93b80fc50d5d3e08a31b3c5c39bfa26af5bbb",
+    "text": "Fork of TypeSafeAI/typesafe-playground with local changes."
+   }
+  }
+ },
+ "provenance": {
+  "fingerprint": "b3ccbfee678105bbf55a78b8958a72958016bbdb973d7d3df5147c1faa48491f",
+  "first_run_at": "2026-12-02T08:39:25Z",
+  "last_changed_at": "2026-12-02T08:39:25Z",
+  "last_run_at": "2026-12-02T08:39:25Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "public/og.png"
+  ],
+  "target": {
+   "id": "CompleteTech-Skills/typesafe-ai-playground",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
