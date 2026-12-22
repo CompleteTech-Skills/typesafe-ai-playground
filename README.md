@@ -93,7 +93,7 @@ The canonical repository catalog is `web/catalog.json`, organized into `packs`. 
 
 Jev's `noul`, `choice`, and `score` outputs are typed decisions. A single run is not a validated accuracy, fairness, or consistency benchmark. Puzzle reference notes are teaching aids; subjective judgments have no universal answer key.
 
-**PLC logic example:** import [`examples/plc-conveyor.json`](examples/plc-conveyor.json) to try **Jev as a PLC: conveyor interlock scan**. It tests run/fault latches, Start/Reset edges, stop priority, interlocks, and timer boundaries with a checked A/B answer key. This is a simulation-only portable example, not a built-in catalog entry or a hardware controller. See the [PLC example guide](docs/plc-example.md) for the program, expected results, and offline checks.
+**PLC logic example:** import [`examples/plc-conveyor.json`](examples/plc-conveyor.json) to try **Jev as a PLC: conveyor interlock scan**. It tests run/fault latches, Start/Reset edges, stop priority, interlocks, and timer boundaries with a checked A/B answer key. This is a simulation-only portable example, not a built-in catalog entry or a hardware controller. See the [PLC example guide](docs/plc-example.md) for the program, expected results, and offline checks, and the [advanced PLC guide](docs/plc-advanced.md) for the 16-challenge multi-scan suite.
 
 ### Conversation lab and question triage
 

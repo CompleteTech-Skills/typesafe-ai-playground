@@ -104,7 +104,7 @@ program, derive a new answer key rather than treating the old key as a grader.
 
 ```sh
 node --test tests/test_plc.js
-npm test
+pnpm test
 ```
 
 The six PLC tests cover the portable file, request projection, answer-key
@@ -115,7 +115,7 @@ test-only; it does not replace Jev in the playground.
 
 These checks do **not** call Jev or establish model accuracy, worst-case
 latency, reliability, or functional safety. The existing CI runs the PLC
-checks through `npm test`. The reference logic is deliberately small and
+checks through `pnpm test`. The reference logic is deliberately small and
 excludes motor feedback, contactor diagnostics, timer accumulation, power-up
 handling, debounce, and any real machine's safety requirements.
 
