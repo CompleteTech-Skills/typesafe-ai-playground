@@ -16,12 +16,43 @@ import {
   Sun,
   Sparkles,
 } from "lucide-react";
+<<<<<<< HEAD
 import {
   homePage,
   playgroundGroups,
   playgroundPages as pages,
 } from "../lib/playground";
 const NARROW_RAIL_ROUTES = new Set(["/jev-chat"]);
+=======
+const pages = [
+  {
+    href: "/",
+    label: "Examples",
+    icon: Blocks,
+    detail: "Explore the possibilities",
+  },
+  {
+    href: "/conversation",
+    label: "Conversation lab",
+    icon: MessageSquare,
+    detail: "Find the right reply",
+  },
+  {
+    href: "/workflow",
+    label: "Workflow chat",
+    icon: GitBranch,
+    detail: "Turn context into a decision",
+  },
+  {
+    href: "/extraction",
+    label: "Document extraction",
+    icon: FileScan,
+    detail: "From source to structured data",
+  },
+  { href: "/memes", label: "Meme lab", icon: Laugh, detail: "Read the room" },
+  { href: "/router", label: "LLM router", icon: GitBranch, detail: "Route with benchmark evidence" },
+];
+>>>>>>> 9da5a1a (feat: add LLM router to workspace navigation)
 export function Shell({ children }: { children: React.ReactNode }) {
   const path = usePathname();
   const sidebarRef = useRef<HTMLElement>(null);
