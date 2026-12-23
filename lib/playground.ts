@@ -115,6 +115,14 @@ export const playgroundGroups = [
         flow: "Request → permitted tool",
       },
       {
+        href: "/router",
+        label: "LLM router",
+        icon: GitBranch,
+        detail:
+          "Route requests across model tiers using dated benchmark evidence and budget policies.",
+        flow: "Request → benchmark-aware route",
+      },
+      {
         href: "/langchain",
         label: "LangChain",
         icon: Plug,
